@@ -48,17 +48,17 @@
 <section class="dpr-home-dashboard-card dpr-home-report-card">
   <div class="dpr-home-dashboard-header">
     <div>
-      <span class="dpr-home-dashboard-kicker">2026-12-02</span>
+      <span class="dpr-home-dashboard-kicker">2026-12-20</span>
       <h3 class="dpr-home-dashboard-title">今日汇总</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">共 17 篇</strong>
+    <strong class="dpr-home-dashboard-count">共 19 篇</strong>
   </div>
   <dl class="dpr-home-dashboard-stats">
     <div class="dpr-home-dashboard-stat"><dt>累计更新</dt><dd>1 次</dd></div>
     <div class="dpr-home-dashboard-stat"><dt>精读</dt><dd>6</dd></div>
-    <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>11</dd></div>
+    <div class="dpr-home-dashboard-stat"><dt>速读</dt><dd>13</dd></div>
   </dl>
-  <p class="dpr-home-dashboard-body">最近更新：2026-12-02 06:53:07 UTC<br>状态：成功</p>
+  <p class="dpr-home-dashboard-body">最近更新：2026-12-20 14:49:32 UTC<br>状态：成功</p>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-brief-card">
   <div class="dpr-home-dashboard-header">
@@ -69,9 +69,9 @@
     <strong class="dpr-home-dashboard-count">AI</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<p>12 月 2 日机器人论文日报共推荐 17 篇，6 篇精读、11 篇速读。</p>
-<p>精读优先看两个方向：QuadArm-VLA（9.0 分）探索四足机器人的全身移动操作，另一篇（8.0 分）聚焦如何让机器人从伸手接触学到推不同类别的物体。</p>
-<p>时间有限就先看 QuadArm-VLA 的摘要和演示图，留意机器人如何协调走动和操作。</p>
+<p>2026-12-20 日报已顺利生成，今日共收录 19 篇论文，精选 6 篇精读与 13 篇速读。</p>
+<p>最值得优先关注的两篇 9.0 分精读方向分别是可控流策略优化（《Flow Policy Optimization with Steerable Editing》）和面向实时操作的潜空间世界-动作模型（《SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation》）。</p>
+<p>建议先精读这两篇 9.0 分论文掌握核心思路，再按兴趣选读 7.0 分的人形机器人快速适应、单扩散网络特征空间规划及自动驾驶闭环后训练等速读内容。</p>
   </div>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-deep-card">
@@ -83,9 +83,9 @@
     <strong class="dpr-home-dashboard-count">6 篇</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation">QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation</span></li><li><span class="dpr-home-dashboard-paper-title" title="A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families">A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families</span></li><li><span class="dpr-home-dashboard-paper-title" title="LiquidMPPI: Liquid Neural Networks for Model-Based Control of Aerial Robots">LiquidMPPI: Liquid Neural Networks for Model-Based Control of Aerial Robots</span></li></ul>
+<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Flow Policy Optimization with Steerable Editing">Flow Policy Optimization with Steerable Editing</span></li><li><span class="dpr-home-dashboard-paper-title" title="SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation">SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation</span></li><li><span class="dpr-home-dashboard-paper-title" title="Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning">Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning</span></li></ul>
   </div>
-  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">uam <strong>6</strong></span></div>
+  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">learnctrl <strong>6</strong></span></div>
 </section>
 <section class="dpr-home-dashboard-card dpr-home-skim-card">
   <div class="dpr-home-dashboard-header">
@@ -93,12 +93,12 @@
       <span class="dpr-home-dashboard-kicker">今日累计</span>
       <h3 class="dpr-home-dashboard-title">速读推荐</h3>
     </div>
-    <strong class="dpr-home-dashboard-count">11 篇</strong>
+    <strong class="dpr-home-dashboard-count">13 篇</strong>
   </div>
   <div class="dpr-home-dashboard-body">
-<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal">Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal</span></li><li><span class="dpr-home-dashboard-paper-title" title="RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation">RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation</span></li><li><span class="dpr-home-dashboard-paper-title" title="X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots">X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots</span></li></ul>
+<ul class="dpr-home-dashboard-paper-list"><li><span class="dpr-home-dashboard-paper-title" title="URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes">URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes</span></li><li><span class="dpr-home-dashboard-paper-title" title="DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network">DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network</span></li><li><span class="dpr-home-dashboard-paper-title" title="Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving">Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving</span></li></ul>
   </div>
-  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">uam <strong>11</strong></span></div>
+  <div class="dpr-home-dashboard-tags"><span class="dpr-home-dashboard-tag">learnctrl <strong>11</strong></span><span class="dpr-home-dashboard-tag">uam <strong>1</strong></span><span class="dpr-home-dashboard-tag">uav-rl <strong>1</strong></span></div>
 </section>
 </div>
 
